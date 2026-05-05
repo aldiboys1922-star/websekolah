@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMK Pemkab Ponorogo | Vokasi Hebat, Siap Kerja</title>
+    <meta name="description" content="Website Resmi SMK Pemkab Ponorogo. Memiliki program keahlian RPL, TKR, TSM, dan TBKR.">
+    <!-- Framework Modern: Bootstrap 5.3 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top glass-navbar">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <img src="img/logo.png" alt="Logo SMK Pemkab" height="40" class="me-2 rounded">
+                <span class="fw-bold text-gradient">SMK Pemkab Ponorogo</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav gap-3 fw-medium">
+                    <li class="nav-item"><a class="nav-link active" href="#beranda">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#profil">Profil Singkat</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#jurusan">Program Keahlian</a></li>
+                    <li class="nav-item"><a class="nav-link btn btn-primary px-4 py-2 text-white rounded-pill shadow-sm btn-daftar" href="#kontak">Hubungi Kami</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="beranda" class="hero-section d-flex align-items-center">
+        <div class="container position-relative z-2 text-center text-md-start">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-5 mb-lg-0">
+                    <span class="badge bg-primary bg-opacity-25 text-primary mb-3 px-3 py-2 rounded-pill border border-primary border-opacity-25">Masa Depan Dimulai di Sini</span>
+                    <h1 class="display-3 fw-bold mb-4 text-white">Wujudkan Mimpimu Menjadi <span class="text-gradient-primary">Profesional Andal</span></h1>
+                    <p class="lead text-white-50 mb-5">SMK Pemkab Ponorogo mencetak lulusan kompeten, berkarakter, dan siap bersaing di dunia industri. Bergabunglah bersama kami!</p>
+                    <div class="d-flex gap-3 justify-content-center justify-content-lg-start">
+                        <a href="#jurusan" class="btn btn-primary btn-lg rounded-pill px-4 py-3 shadow-lg btn-hover-scale"><i class="fa-solid fa-rocket me-2"></i> Eksplor Jurusan</a>
+                        <a href="#profil" class="btn btn-outline-light btn-lg rounded-pill px-4 py-3 btn-hover-scale"><i class="fa-solid fa-play me-2"></i> Profil Sekolah</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 d-none d-lg-block">
+                    <div class="hero-image-wrapper">
+                        <img src="img/hero.png" alt="Aktivitas Siswa" class="img-fluid rounded-4 shadow-2xl hero-img">
+                        <div class="floating-card glass-card p-3 d-flex align-items-center gap-3">
+                            <div class="icon-box bg-success bg-opacity-25 text-success rounded-circle d-flex align-items-center justify-content-center">
+                                <i class="fa-solid fa-check"></i>
+                            </div>
+                            <div>
+                                <h6 class="mb-0 fw-bold">Akreditasi A</h6>
+                                <small class="text-muted">Teruji Kualitasnya</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Profil Singkat -->
+    <section id="profil" class="py-6 bg-light">
+        <div class="container py-5">
+            <div class="row justify-content-center text-center mb-5">
+                <div class="col-lg-8">
+                    <h2 class="fw-bold section-title">Mengenal Lebih Dekat</h2>
+                    <p class="text-muted">Sekolah vokasi unggulan dengan fasilitas lengkap dan tenaga pengajar profesional yang berdedikasi membangun generasi unggul.</p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="feature-card p-4 rounded-4 bg-white shadow-sm text-center h-100">
+                        <div class="icon-lg bg-primary bg-opacity-10 text-primary rounded-circle mb-4 mx-auto">
+                            <i class="fa-solid fa-chalkboard-user"></i>
+                        </div>
+                        <h5 class="fw-bold">Guru Profesional</h5>
+                        <p class="text-muted mb-0">Dididik oleh tenaga pendidik bersertifikasi dan berpengalaman di bidangnya.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card p-4 rounded-4 bg-white shadow-sm text-center h-100">
+                        <div class="icon-lg bg-warning bg-opacity-10 text-warning rounded-circle mb-4 mx-auto">
+                            <i class="fa-solid fa-gears"></i>
+                        </div>
+                        <h5 class="fw-bold">Fasilitas Lengkap</h5>
+                        <p class="text-muted mb-0">Dilengkapi dengan bengkel dan laboratorium praktik berstandar industri.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card p-4 rounded-4 bg-white shadow-sm text-center h-100">
+                        <div class="icon-lg bg-success bg-opacity-10 text-success rounded-circle mb-4 mx-auto">
+                            <i class="fa-solid fa-handshake"></i>
+                        </div>
+                        <h5 class="fw-bold">Kerja Sama Industri</h5>
+                        <p class="text-muted mb-0">Jaringan luas dengan berbagai perusahaan untuk penyaluran lulusan langsung kerja.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Jurusan Section -->
+    <section id="jurusan" class="py-6 section-jurusan">
+        <div class="container py-5">
+            <div class="row justify-content-center text-center mb-5">
+                <div class="col-lg-8">
+                    <h2 class="fw-bold section-title">Program Keahlian</h2>
+                    <p class="text-muted">4 Pilihan jurusan untuk mempersiapkan karir terbaikmu di masa depan.</p>
+                </div>
+            </div>
+            
+            <div class="row g-4">
+                <!-- RPL -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="card jurusan-card border-0 shadow-sm h-100 overflow-hidden">
+                        <div class="card-img-container">
+                            <img src="img/rpl.png" class="card-img-top" alt="RPL">
+                            <div class="overlay"></div>
+                            <span class="badge bg-primary position-absolute top-0 end-0 m-3 z-2">RPL</span>
+                        </div>
+                        <div class="card-body p-4 text-center">
+                            <div class="jurusan-icon bg-primary text-white rounded-circle mx-auto mb-3">
+                                <i class="fa-solid fa-laptop-code"></i>
+                            </div>
+                            <h5 class="card-title fw-bold">Rekayasa Perangkat Lunak</h5>
+                            <p class="card-text text-muted small">Fokus pada pembuatan, pemeliharaan, dan manajemen aplikasi atau sistem perangkat lunak.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- TKR -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="card jurusan-card border-0 shadow-sm h-100 overflow-hidden">
+                        <div class="card-img-container">
+                            <img src="img/tkr.png" class="card-img-top" alt="TKR">
+                            <div class="overlay"></div>
+                            <span class="badge bg-danger position-absolute top-0 end-0 m-3 z-2">TKR</span>
+                        </div>
+                        <div class="card-body p-4 text-center">
+                            <div class="jurusan-icon bg-danger text-white rounded-circle mx-auto mb-3">
+                                <i class="fa-solid fa-car"></i>
+                            </div>
+                            <h5 class="card-title fw-bold">Teknik Kendaraan Ringan</h5>
+                            <p class="card-text text-muted small">Mempelajari keahlian di bidang mesin, sasis, dan kelistrikan mobil untuk perbaikan dan perawatan.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TSM -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="card jurusan-card border-0 shadow-sm h-100 overflow-hidden">
+                        <div class="card-img-container">
+                            <img src="img/tsm.png" class="card-img-top" alt="TSM">
+                            <div class="overlay"></div>
+                            <span class="badge bg-warning text-dark position-absolute top-0 end-0 m-3 z-2">TSM</span>
+                        </div>
+                        <div class="card-body p-4 text-center">
+                            <div class="jurusan-icon bg-warning text-dark rounded-circle mx-auto mb-3">
+                                <i class="fa-solid fa-motorcycle"></i>
+                            </div>
+                            <h5 class="card-title fw-bold">Teknik Sepeda Motor</h5>
+                            <p class="card-text text-muted small">Pembelajaran terfokus pada teknik perawatan, perbaikan, dan modifikasi sepeda motor.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TBKR -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="card jurusan-card border-0 shadow-sm h-100 overflow-hidden">
+                        <div class="card-img-container">
+                            <img src="img/tbkr.png" class="card-img-top" alt="TBKR">
+                            <div class="overlay"></div>
+                            <span class="badge bg-success position-absolute top-0 end-0 m-3 z-2">TBKR</span>
+                        </div>
+                        <div class="card-body p-4 text-center">
+                            <div class="jurusan-icon bg-success text-white rounded-circle mx-auto mb-3">
+                                <i class="fa-solid fa-spray-can"></i>
+                            </div>
+                            <h5 class="card-title fw-bold">Teknik Bodi Kendaraan</h5>
+                            <p class="card-text text-muted small">Ahli dalam perbaikan bodi, pengelasan, dan pengecatan ulang kendaraan roda empat.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section py-5 bg-primary text-white position-relative overflow-hidden">
+        <div class="container position-relative z-2 text-center">
+            <h2 class="fw-bold mb-4">Siap Bergabung dengan SMK Pemkab Ponorogo?</h2>
+            <p class="lead mb-4 text-white-50">Pendaftaran Peserta Didik Baru (PPDB) telah dibuka. Segera amankan kursimu!</p>
+            <a href="#" class="btn btn-light btn-lg px-5 py-3 rounded-pill fw-bold text-primary shadow">Daftar Sekarang</a>
+        </div>
+        <div class="cta-pattern"></div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="kontak" class="bg-dark text-white pt-6 pb-4">
+        <div class="container pt-5">
+            <div class="row mb-5">
+                <div class="col-lg-4 mb-4 mb-lg-0">
+                    <div class="d-flex align-items-center mb-3">
+                        <img src="img/logo.png" alt="Logo" height="50" class="me-3 bg-white rounded p-1">
+                        <h4 class="fw-bold mb-0">SMK Pemkab</h4>
+                    </div>
+                    <p class="text-white-50 mb-4">Mencetak tenaga kerja profesional, mandiri, dan berkarakter mulia yang siap bersaing secara global.</p>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fa-brands fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 offset-lg-1 col-md-4 mb-4 mb-md-0">
+                    <h5 class="fw-bold mb-4">Tautan Cepat</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#beranda">Beranda</a></li>
+                        <li><a href="#profil">Profil</a></li>
+                        <li><a href="#jurusan">Jurusan</a></li>
+                        <li><a href="#">PPDB</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-4 mb-4 mb-md-0">
+                    <h5 class="fw-bold mb-4">Jurusan</h5>
+                    <ul class="list-unstyled footer-links">
+                        <li><a href="#">RPL</a></li>
+                        <li><a href="#">TKR</a></li>
+                        <li><a href="#">TSM</a></li>
+                        <li><a href="#">TBKR</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-4">
+                    <h5 class="fw-bold mb-4">Kontak Kami</h5>
+                    <ul class="list-unstyled text-white-50 contact-list">
+                        <li class="mb-3 d-flex"><i class="fa-solid fa-location-dot mt-1 me-3 text-primary"></i> <span>Jl. Ponorogo Raya No.123, Kabupaten Ponorogo, Jawa Timur</span></li>
+                        <li class="mb-3 d-flex"><i class="fa-solid fa-phone mt-1 me-3 text-primary"></i> <span>(0352) 123456</span></li>
+                        <li class="mb-3 d-flex"><i class="fa-solid fa-envelope mt-1 me-3 text-primary"></i> <span>info@smkpemkabponorogo.sch.id</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-top border-secondary pt-4 text-center text-white-50">
+                <p class="mb-0">&copy; 2026 SMK Pemkab Ponorogo. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Navbar Scrolled Effect
+        window.addEventListener('scroll', () => {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+    </script>
+</body>
+</html>
